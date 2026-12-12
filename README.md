@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/fathimafida123/leetcode/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/fathimafida123/leetcode/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/fathimafida123/leetcode/tree/master/0070-climbing-stairs) |
+| [0231-power-of-two](https://github.com/fathimafida123/leetcode/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/fathimafida123/leetcode/tree/master/0263-ugly-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/fathimafida123/leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/fathimafida123/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/fathimafida123/leetcode/tree/master/0136-single-number) |
+| [0231-power-of-two](https://github.com/fathimafida123/leetcode/tree/master/0231-power-of-two) |
 ## Hash Table
 |  |
 | ------- |
@@ -139,4 +141,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/fathimafida123/leetcode/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/fathimafida123/leetcode/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/fathimafida123/leetcode/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
