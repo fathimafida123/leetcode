@@ -145,5 +145,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [0584-find-customer-referee](https://github.com/fathimafida123/leetcode/tree/master/0584-find-customer-referee) |
 | [1683-invalid-tweets](https://github.com/fathimafida123/leetcode/tree/master/1683-invalid-tweets) |
 <!---LeetCode Topics End-->
